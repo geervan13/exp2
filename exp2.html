@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Responsive Demo — Property Improvements</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container">
+      <h1 class="logo">Home+Improve</h1>
+      <nav class="main-nav">
+        <a href="#features">Features</a>
+        <a href="#about">About</a>
+        <a href="#contact">Contact</a>
+      </nav>
+      <button class="menu-btn" aria-label="Toggle menu">☰</button>
+    </div>
+  </header>
+
+  <section class="hero">
+    <div class="container hero-grid">
+      <div class="hero-text">
+        <h2>Make your home more valuable — affordably</h2>
+        <p>Personalized, cost-effective improvement ideas with visual previews and trusted vendors.</p>
+        <a class="cta" href="#ideas">See ideas</a>
+      </div>
+      <div class="hero-image" aria-hidden="true">
+        <div class="mock-card">
+          <h3>Before</h3>
+          <div class="mock-box before"></div>
+          <h3>After</h3>
+          <div class="mock-box after"></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="features" class="container features">
+    <article class="feature">
+      <h3>Personalized suggestions</h3>
+      <p>Shortlist practical upgrades for kitchens, bathrooms, and façades based on budget and style.</p>
+    </article>
+    <article class="feature">
+      <h3>Cost estimates</h3>
+      <p>Transparent ballpark pricing and prioritized improvements to maximize ROI.</p>
+    </article>
+    <article class="feature">
+      <h3>Connect to vendors</h3>
+      <p>Find local contractors, designers, and trusted marketplaces.</p>
+    </article>
+  </section>
+
+  <!-- Added in about-feature branch -->
+  <section id="about" class="container about">
+    <h2>About Home+Improve</h2>
+    <p>Home+Improve is a digital platform designed for Indian middle-class families to discover cost-effective, impactful ways to enhance their homes. Our mission is to connect users with personalized ideas, expert advice, and trusted vendors — making property improvement simple and affordable.</p>
+  </section>
+
+  <!-- Added in contact-feature branch -->
+  <section id="contact" class="container contact">
+    <h2>Contact Us</h2>
+    <form>
+      <label for="name">Name:</label>
+      <input type="text" id="name" name="name" required />
+
+      <label for="email">Email:</label>
+      <input type="email" id="email" name="email" required />
+
+      <label for="message">Message:</label>
+      <textarea id="message" name="message" rows="5" required></textarea>
+
+      <button type="submit" class="cta">Send Message</button>
+    </form>
+  </section>
+
+  <footer>
+    <div class="container footer-grid">
+      <p>© 2025 Home+Improve — built for Indian middle-class families</p>
+      <nav>
+        <a href="#">Privacy</a>
+        <a href="#">Terms</a>
+      </nav>
+    </div>
+  </footer>
+
+  <script>
+    const btn = document.querySelector('.menu-btn');
+    const nav = document.querySelector('.main-nav');
+    btn.addEventListener('click', () => nav.classList.toggle('open'));
+  </script>
+</body>
+</html>
